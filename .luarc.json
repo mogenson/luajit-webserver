@@ -16,8 +16,7 @@
     ],
     "ignoreDir": [
       ".busted",
-      ".direnv/flake-inputs",
-      ".direnv/bin"
+      ".direnv"
     ]
   },
   "files.associations": {
